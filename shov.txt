@@ -1,0 +1,19 @@
+ git config --global user.name musfiqurshovit7
+
+
+git config --global user.email musfiqurshovit62@gmail.com
+
+
+ git config --global --list
+user.name=musfiqurshovit7
+user.email=musfiqurshovit62@gmail.com
+
+
+ git init
+
+ git commit -m "shovit"
+
+
+git remote add origin https://github.com/musfiqurshovit7/rahman.git
+
+git push -u origin master
